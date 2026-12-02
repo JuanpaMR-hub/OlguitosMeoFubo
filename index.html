@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1115">
+  <title>Pichanga · Videos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <h1 class="brand">⚽ Pichanga <span>Videos</span></h1>
+      <input id="search" class="search" type="search" placeholder="Buscar por título…" aria-label="Buscar">
+    </div>
+  </header>
+
+  <main id="gallery" class="gallery" aria-live="polite"></main>
+  <p id="empty" class="empty" hidden>No hay videos para mostrar.</p>
+
+  <!-- Visor -->
+  <div id="viewer" class="viewer" hidden>
+    <div class="viewer__bar">
+      <button id="btn-close" class="icon-btn" aria-label="Cerrar">✕</button>
+      <div class="viewer__info">
+        <strong id="viewer-title"></strong>
+        <small id="viewer-date"></small>
+      </div>
+      <button id="btn-download" class="btn">⬇ Descargar</button>
+    </div>
+    <div class="viewer__stage">
+      <button id="btn-prev" class="nav nav--prev" aria-label="Anterior">‹</button>
+      <video id="player" controls playsinline preload="metadata"></video>
+      <button id="btn-next" class="nav nav--next" aria-label="Siguiente">›</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
